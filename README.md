@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1903** - SS Petriana struck a reef near Point Nepean, leading to Australia's first major oil spill and a debate over the White Australia policy. ([Read more](https://en.wikipedia.org/wiki/SS_Petriana))
+> **1899** - FC Barcelona, one of the most successful clubs in Spanish football, was founded by Swiss football pioneer Joan Gamper. ([Read more](https://en.wikipedia.org/wiki/FC_Barcelona))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium |
+| [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-11-28 05:42:17 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-11-29 04:50:44 UTC</sub></p>
