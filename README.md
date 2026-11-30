@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1899** - FC Barcelona, one of the most successful clubs in Spanish football, was founded by Swiss football pioneer Joan Gamper. ([Read more](https://en.wikipedia.org/wiki/FC_Barcelona))
+> **1954** - A meteorite crashed through a roof in Sylacauga, Alabama, and hit a sleeping woman in the first verified case of a human being injured by an extraterrestrial object. ([Read more](https://en.wikipedia.org/wiki/Sylacauga_(meteorite)))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard |
+| [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-11-29 04:50:44 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-11-30 05:26:02 UTC</sub></p>
