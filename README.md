@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1954** - A meteorite crashed through a roof in Sylacauga, Alabama, and hit a sleeping woman in the first verified case of a human being injured by an extraterrestrial object. ([Read more](https://en.wikipedia.org/wiki/Sylacauga_(meteorite)))
+> **1934** - Soviet politician Sergei Kirov was assassinated at the Smolny Institute in Leningrad. ([Read more](https://en.wikipedia.org/wiki/Sergei_Kirov))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium |
+| [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-11-30 05:26:02 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-01 13:21:18 UTC</sub></p>
