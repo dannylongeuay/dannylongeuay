@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1934** - Soviet politician Sergei Kirov was assassinated at the Smolny Institute in Leningrad. ([Read more](https://en.wikipedia.org/wiki/Sergei_Kirov))
+> **2016** - A fire broke out at an illegally converted warehouse in Oakland, California, killing 36 people. ([Read more](https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium |
+| [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-01 13:21:18 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-02 19:26:04 UTC</sub></p>
