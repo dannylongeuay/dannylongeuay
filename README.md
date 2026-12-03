@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **2016** - A fire broke out at an illegally converted warehouse in Oakland, California, killing 36 people. ([Read more](https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire))
+> **1910** - Freda Du Faur became the first woman to climb Aoraki / Mount Cook, the highest peak in New Zealand. ([Read more](https://en.wikipedia.org/wiki/Freda_Du_Faur))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium |
+| [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-02 19:26:04 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-03 23:00:53 UTC</sub></p>
