@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1910** - Freda Du Faur became the first woman to climb Aoraki / Mount Cook, the highest peak in New Zealand. ([Read more](https://en.wikipedia.org/wiki/Freda_Du_Faur))
+> **1992** - U.S. president George H. W. Bush ordered American troops into Somalia to help provide humanitarian aid and restore order during the ongoing Somali Civil War. ([Read more](https://en.wikipedia.org/wiki/George_H._W._Bush))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard |
+| [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-03 23:00:53 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-04 12:15:53 UTC</sub></p>
