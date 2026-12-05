@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1992** - U.S. president George H. W. Bush ordered American troops into Somalia to help provide humanitarian aid and restore order during the ongoing Somali Civil War. ([Read more](https://en.wikipedia.org/wiki/George_H._W._Bush))
+> **1484** - Pope Innocent VIII issued the papal bull Summis desiderantes affectibus, which gave the Dominican inquisitor Heinrich Kramer the explicit authority to prosecute witchcraft in Germany. ([Read more](https://en.wikipedia.org/wiki/Pope_Innocent_VIII))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy |
+| [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-04 12:15:53 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-05 05:27:27 UTC</sub></p>
