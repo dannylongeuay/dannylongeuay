@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1484** - Pope Innocent VIII issued the papal bull Summis desiderantes affectibus, which gave the Dominican inquisitor Heinrich Kramer the explicit authority to prosecute witchcraft in Germany. ([Read more](https://en.wikipedia.org/wiki/Pope_Innocent_VIII))
+> **1992** - The Babri Masjid in Ayodhya, India, was demolished by Hindu Kar Sevaks, who believed that it was built on the birthplace of Rama. ([Read more](https://en.wikipedia.org/wiki/Babri_Masjid))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium |
+| [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-05 05:27:27 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-06 05:03:07 UTC</sub></p>
