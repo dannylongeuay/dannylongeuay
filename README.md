@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1992** - The Babri Masjid in Ayodhya, India, was demolished by Hindu Kar Sevaks, who believed that it was built on the birthplace of Rama. ([Read more](https://en.wikipedia.org/wiki/Babri_Masjid))
+> **1975** - The Indonesian military began a lengthy occupation of East Timor under the pretext of anti-colonialism. ([Read more](https://en.wikipedia.org/wiki/Indonesian_occupation_of_East_Timor))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard |
+| [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-06 05:03:07 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-07 05:28:39 UTC</sub></p>
