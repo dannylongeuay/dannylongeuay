@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1975** - The Indonesian military began a lengthy occupation of East Timor under the pretext of anti-colonialism. ([Read more](https://en.wikipedia.org/wiki/Indonesian_occupation_of_East_Timor))
+> **2024** - The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition. ([Read more](https://en.wikipedia.org/wiki/Syrian_civil_war))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-07 05:28:39 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-08 09:12:03 UTC</sub></p>
