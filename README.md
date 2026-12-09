@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **2024** - The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition. ([Read more](https://en.wikipedia.org/wiki/Syrian_civil_war))
+> **1948** - The United Nations General Assembly adopted the Genocide Convention, which defines genocide in legal terms and obligates its signatories to pursue the enforcement of its prohibition. ([Read more](https://en.wikipedia.org/wiki/United_Nations_General_Assembly))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium |
+| [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-08 09:12:03 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-09 08:48:31 UTC</sub></p>
