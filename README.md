@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1948** - The United Nations General Assembly adopted the Genocide Convention, which defines genocide in legal terms and obligates its signatories to pursue the enforcement of its prohibition. ([Read more](https://en.wikipedia.org/wiki/United_Nations_General_Assembly))
+> **1941** - Second World War: The Royal Navy capital ships HMS Prince of Wales and HMS Repulse were sunk by Imperial Japanese Navy torpedo bombers east of Malaya. ([Read more](https://en.wikipedia.org/wiki/World_War_II))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard |
+| [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-09 08:48:31 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-10 12:18:12 UTC</sub></p>
