@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1941** - Second World War: The Royal Navy capital ships HMS Prince of Wales and HMS Repulse were sunk by Imperial Japanese Navy torpedo bombers east of Malaya. ([Read more](https://en.wikipedia.org/wiki/World_War_II))
+> **1907** - The original Parliament House in Wellington, New Zealand, was destroyed by fire (pictured). ([Read more](https://en.wikipedia.org/wiki/Parliament_House%2C_Wellington))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium |
+| [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-10 12:18:12 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-11 12:59:43 UTC</sub></p>
