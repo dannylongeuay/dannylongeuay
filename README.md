@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1907** - The original Parliament House in Wellington, New Zealand, was destroyed by fire (pictured). ([Read more](https://en.wikipedia.org/wiki/Parliament_House%2C_Wellington))
+> **1911** - The final Delhi Durbar, a mass assembly at Coronation Park to mark the succession of an emperor or empress of India, was held. ([Read more](https://en.wikipedia.org/wiki/Delhi_Durbar))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium |
+| [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-11 12:59:43 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-12 13:08:00 UTC</sub></p>
