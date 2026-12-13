@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1911** - The final Delhi Durbar, a mass assembly at Coronation Park to mark the succession of an emperor or empress of India, was held. ([Read more](https://en.wikipedia.org/wiki/Delhi_Durbar))
+> **1960** - With Haile Selassie (pictured), Emperor of Ethiopia, out of the country, four conspirators staged a coup attempt to install Crown Prince Asfaw Wossen on the throne. ([Read more](https://en.wikipedia.org/wiki/Haile_Selassie))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-12 13:08:00 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-13 10:59:35 UTC</sub></p>
