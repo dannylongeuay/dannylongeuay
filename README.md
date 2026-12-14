@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1960** - With Haile Selassie (pictured), Emperor of Ethiopia, out of the country, four conspirators staged a coup attempt to install Crown Prince Asfaw Wossen on the throne. ([Read more](https://en.wikipedia.org/wiki/Haile_Selassie))
+> **1972** - Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon. ([Read more](https://en.wikipedia.org/wiki/Extravehicular_activity))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy |
+| [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-13 10:59:35 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-14 11:46:25 UTC</sub></p>
