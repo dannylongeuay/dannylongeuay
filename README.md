@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1972** - Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon. ([Read more](https://en.wikipedia.org/wiki/Extravehicular_activity))
+> **1871** - Sixteen-year-old Ella Stewart sent the first telegraphed message from Arizona Territory. ([Read more](https://en.wikipedia.org/wiki/Ella_Stewart_Udall))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard |
+| [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-14 11:46:25 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-15 17:47:58 UTC</sub></p>
