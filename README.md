@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1871** - Sixteen-year-old Ella Stewart sent the first telegraphed message from Arizona Territory. ([Read more](https://en.wikipedia.org/wiki/Ella_Stewart_Udall))
+> **1653** - Oliver Cromwell became Lord Protector of the Commonwealth of England. ([Read more](https://en.wikipedia.org/wiki/Oliver_Cromwell))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium |
+| [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-15 17:47:58 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-16 10:42:00 UTC</sub></p>
