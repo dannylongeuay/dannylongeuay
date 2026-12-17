@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1653** - Oliver Cromwell became Lord Protector of the Commonwealth of England. ([Read more](https://en.wikipedia.org/wiki/Oliver_Cromwell))
+> **1945** - The modern flag of Kurdistan was raised for the first time in Mahabad, Iran. ([Read more](https://en.wikipedia.org/wiki/Flag_of_Kurdistan))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-16 10:42:00 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-17 04:02:39 UTC</sub></p>
