@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1945** - The modern flag of Kurdistan was raised for the first time in Mahabad, Iran. ([Read more](https://en.wikipedia.org/wiki/Flag_of_Kurdistan))
+> **1958** - The United States launched SCORE (rocket pictured), the world's first communications satellite. ([Read more](https://en.wikipedia.org/wiki/SCORE_(satellite)))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+| [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-17 04:02:39 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-18 03:25:30 UTC</sub></p>
