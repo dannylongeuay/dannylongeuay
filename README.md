@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1958** - The United States launched SCORE (rocket pictured), the world's first communications satellite. ([Read more](https://en.wikipedia.org/wiki/SCORE_(satellite)))
+> **1997** - Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States. ([Read more](https://en.wikipedia.org/wiki/Titanic_(1997_film)))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-18 03:25:30 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-19 03:19:58 UTC</sub></p>
