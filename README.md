@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1997** - Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States. ([Read more](https://en.wikipedia.org/wiki/Titanic_(1997_film)))
+> **1995** - American Airlines Flight 965 crashed into a mountain in Buga, Colombia, killing 159 of the 163 people on board. ([Read more](https://en.wikipedia.org/wiki/American_Airlines_Flight_965))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy |
+| [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-19 03:19:58 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-20 03:00:08 UTC</sub></p>
