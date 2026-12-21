@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1995** - American Airlines Flight 965 crashed into a mountain in Buga, Colombia, killing 159 of the 163 people on board. ([Read more](https://en.wikipedia.org/wiki/American_Airlines_Flight_965))
+> **1620** - The Pilgrims aboard the Mayflower landed at present-day Plymouth, Massachusetts, to establish the Plymouth Colony. ([Read more](https://en.wikipedia.org/wiki/Pilgrims_(Plymouth_Colony)))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium |
+| [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-20 03:00:08 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-21 03:21:52 UTC</sub></p>
