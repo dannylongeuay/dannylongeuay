@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1620** - The Pilgrims aboard the Mayflower landed at present-day Plymouth, Massachusetts, to establish the Plymouth Colony. ([Read more](https://en.wikipedia.org/wiki/Pilgrims_(Plymouth_Colony)))
+> **401** - Pope Innocent I began his papacy, succeeding Anastasius I. ([Read more](https://en.wikipedia.org/wiki/Pope_Innocent_I))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-21 03:21:52 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-22 04:59:14 UTC</sub></p>
