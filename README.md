@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **401** - Pope Innocent I began his papacy, succeeding Anastasius I. ([Read more](https://en.wikipedia.org/wiki/Pope_Innocent_I))
+> **1783** - George Washington resigned as commander-in-chief of the Continental Army at the Maryland State House in Annapolis (painting shown). ([Read more](https://en.wikipedia.org/wiki/George_Washington))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-22 04:59:14 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-23 04:13:51 UTC</sub></p>
