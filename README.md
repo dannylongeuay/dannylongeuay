@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1783** - George Washington resigned as commander-in-chief of the Continental Army at the Maryland State House in Annapolis (painting shown). ([Read more](https://en.wikipedia.org/wiki/George_Washington))
+> **1826** - U.S. Military Academy cadets in West Point, New York, rioted after consuming eggnog with whiskey during a Christmas party. ([Read more](https://en.wikipedia.org/wiki/United_States_Military_Academy))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard |
+| [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-23 04:13:51 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-24 04:20:14 UTC</sub></p>
