@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1826** - U.S. Military Academy cadets in West Point, New York, rioted after consuming eggnog with whiskey during a Christmas party. ([Read more](https://en.wikipedia.org/wiki/United_States_Military_Academy))
+> **1990** - British computer programmer Tim Berners-Lee introduced WorldWideWeb, the world's first web browser and WYSIWYG HTML editor. ([Read more](https://en.wikipedia.org/wiki/Tim_Berners-Lee))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium |
+| [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-24 04:20:14 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-25 04:00:04 UTC</sub></p>
