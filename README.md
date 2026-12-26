@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1990** - British computer programmer Tim Berners-Lee introduced WorldWideWeb, the world's first web browser and WYSIWYG HTML editor. ([Read more](https://en.wikipedia.org/wiki/Tim_Berners-Lee))
+> **1606** - The first known performance of King Lear, a tragedy written by William Shakespeare and based on the legend of Leir of Britain, took place before King James I. ([Read more](https://en.wikipedia.org/wiki/King_Lear))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium |
+| [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-25 04:00:04 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-26 03:58:48 UTC</sub></p>
