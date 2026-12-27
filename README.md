@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1606** - The first known performance of King Lear, a tragedy written by William Shakespeare and based on the legend of Leir of Britain, took place before King James I. ([Read more](https://en.wikipedia.org/wiki/King_Lear))
+> **1657** - Citizens of New Netherland presented the Flushing Remonstrance to Peter Stuyvesant, the director general of the colonial province, requesting an exemption to his ban on Quaker worship. ([Read more](https://en.wikipedia.org/wiki/New_Netherland))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy |
+| [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-26 03:58:48 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-27 03:41:25 UTC</sub></p>
