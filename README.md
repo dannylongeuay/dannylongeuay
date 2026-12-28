@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1657** - Citizens of New Netherland presented the Flushing Remonstrance to Peter Stuyvesant, the director general of the colonial province, requesting an exemption to his ban on Quaker worship. ([Read more](https://en.wikipedia.org/wiki/New_Netherland))
+> **1862** - American Civil War: Union forces defeated a Confederate cavalry unit in the Van Buren raid, capturing three steamboats, Confederate troops, and various supplies. ([Read more](https://en.wikipedia.org/wiki/American_Civil_War))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy |
+| [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-27 03:41:25 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-28 04:03:05 UTC</sub></p>
