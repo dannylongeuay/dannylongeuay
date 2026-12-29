@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1862** - American Civil War: Union forces defeated a Confederate cavalry unit in the Van Buren raid, capturing three steamboats, Confederate troops, and various supplies. ([Read more](https://en.wikipedia.org/wiki/American_Civil_War))
+> **1940** - Second World War: The Luftwaffe began a major night bombing raid on the British capital as part of the Blitz, beginning what was later called the Second Great Fire of London (pictured). ([Read more](https://en.wikipedia.org/wiki/World_War_II))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium |
+| [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-28 04:03:05 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-29 05:25:36 UTC</sub></p>
