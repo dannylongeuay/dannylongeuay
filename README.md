@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1940** - Second World War: The Luftwaffe began a major night bombing raid on the British capital as part of the Blitz, beginning what was later called the Second Great Fire of London (pictured). ([Read more](https://en.wikipedia.org/wiki/World_War_II))
+> **2006** - Basque nationalist group ETA detonated a van bomb at Madrid–Barajas Airport in Spain, ending a nine-month ceasefire. ([Read more](https://en.wikipedia.org/wiki/Basque_nationalism))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+| [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-29 05:25:36 UTC</sub></p>
+<p align="center"><sub>Last updated: 2026-12-30 04:22:12 UTC</sub></p>
