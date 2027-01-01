@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **1965** - Central African military officers led by Jean-Bédel Bokassa began a coup d'état against the government of President David Dacko. ([Read more](https://en.wikipedia.org/wiki/Jean-B%C3%A9del_Bokassa))
+> **2017** - An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others. ([Read more](https://en.wikipedia.org/wiki/Istanbul_nightclub_shooting))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy |
+| [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2026-12-31 04:32:55 UTC</sub></p>
+<p align="center"><sub>Last updated: 2027-01-01 04:48:47 UTC</sub></p>
