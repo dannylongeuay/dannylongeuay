@@ -40,7 +40,7 @@
 
 ### On This Day in History
 
-> **2017** - An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others. ([Read more](https://en.wikipedia.org/wiki/Istanbul_nightclub_shooting))
+> **2009** - Sri Lankan civil war: The Sri Lankan army captured the town of Kilinochchi from the Liberation Tigers of Tamil Eelam, concluding the Battle of Kilinochchi. ([Read more](https://en.wikipedia.org/wiki/Sri_Lankan_civil_war))
 
 <hr/>
 
@@ -48,8 +48,8 @@
 
 | Problem | Difficulty |
 |---------|------------|
-| [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy |
+| [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy |
 
 <hr/>
 
-<p align="center"><sub>Last updated: 2027-01-01 04:48:47 UTC</sub></p>
+<p align="center"><sub>Last updated: 2027-01-02 04:16:54 UTC</sub></p>
